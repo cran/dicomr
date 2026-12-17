@@ -61,10 +61,10 @@ EOT
 if ${CXX} ${CPPFLAGS} ${PKG_CPPFLAGS} ${CXXFLAGS} conftest_dicomr.cpp \
      -o conftest_dicomr ${LDFLAGS} ${PKG_LIBS} >configure.log 2>&1; then
   echo "* libjpeg and zlib: OK"
-  rm -f conftest_dicomr.cpp conftest_dicomr configure.log
+  rm -rf conftest_dicomr.cpp conftest_dicomr conftest_dicomr.dSYM configure.log
 else
   cat configure.log
-  rm -f conftest_dicomr.cpp conftest_dicomr configure.log
+  rm -rf conftest_dicomr.cpp conftest_dicomr conftest_dicomr.dSYM configure.log
   cat <<EOT
 ---------------------------------------------------------------------
 ERROR: dicomr needs the libjpeg and zlib development files.

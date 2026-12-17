@@ -1,7 +1,7 @@
 Package: dicomr
 Type: Package
 Title: Read, Write and Decode DICOM Medical Image Files
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("Matt", "Segar", email = "cscswimmer227@gmail.com",
            role = c("aut", "cre", "cph")),
@@ -34,7 +34,7 @@ SystemRequirements: libjpeg (deb: libjpeg-dev, rpm:
 Config/testthat/edition: 3
 RoxygenNote: 7.3.1
 NeedsCompilation: yes
-Packaged: 2026-11-01 13:32:49 UTC; matt
+Packaged: 2026-11-29 13:26:26 UTC; matt
 Author: Matt Segar [aut, cre, cph],
   Darcy Mason [ctb, cph] (author of 'pydicom', from which the DICOM data
     dictionary is derived),
@@ -42,4 +42,4 @@ Author: Matt Segar [aut, cre, cph],
     'pydicom')
 Maintainer: Matt Segar <cscswimmer227@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-11-26 16:20:08 UTC
+Date/Publication: 2026-12-17 19:30:15 UTC

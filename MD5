@@ -1,8 +1,8 @@
-eb763e7b4bbcd79518437532e1ffe7da *DESCRIPTION
+70b950b975491e289a58e99b53b68626 *DESCRIPTION
 a2f88df619c89cb2f8a487839835eff9 *LICENSE
 6890043a3b165d354d9356c5adf7c3b8 *LICENSE.note
 1a617f32ae274f762fb33bec5d3999aa *NAMESPACE
-b1bca1e0c3971b6a8c106b668ed0c108 *NEWS.md
+376e67381ab37c0be4aa48572552950c *NEWS.md
 d5de72d1241570b58e8f06c678f4cf28 *R/RcppExports.R
 e48f3c3e5eeb776e5dc0bf95a25e428f *R/dataset.R
 cc2d030562000563a2a06884276e23ac *R/dicomr-package.R
@@ -12,8 +12,8 @@ e816d1e4bb9d69a4cfc751ed3c389095 *R/ultrasound.R
 c27616ffa538775b8c8f50f47f66cc32 *R/validate.R
 ffca8917d2ae65c5e7834ef844cc31cc *R/write.R
 3b6366243884ce913dd98a2d2fc705a3 *README.md
-9e109c7078a65cef7ecb4d837fbceeb4 *cleanup
-0b528fde475485122a9ed8b5665d0109 *configure
+6bffc3e013dacfe7e8cc10b94ab88037 *cleanup
+84438c0fb0cd1efa1942dc625107e0ef *configure
 3dca2d734e897fe9e8ca4e2341f50c80 *inst/extdata/ct_synthetic.dcm
 77ec78d77d0562c257ea73e255cb3d4d *inst/extdata/echo_synthetic.dcm
 b955bc013ee83a20abcade336e9c8ef1 *inst/python/pydicom_reference.py
@@ -45,8 +45,10 @@ dfbc875b6979ac8c7ad068c6819d05de *src/RcppExports.cpp
 be5ebf5df2065482d77ba7ab17dd6b8e *src/dicomr.h
 9b00adb7fd4ab0c101847ca27d051cc4 *src/dict.cpp
 fa67700f09dc79ec82d0f9ca7fe2e648 *src/dict_data.h
+9b9e7923e65608c9d64f0483e85c0524 *src/jpeg.cpp
+b9d1f570800a21e1dce5f5a2c7832c3b *src/jpeg_decode.h
 2f7d5ffad07a1b7a3022a2ff2aeeca3f *src/parser.cpp
-c462242db3689fff82a1f60995d39aa0 *src/pixels.cpp
+7a97f71096362d366d491faad15c4128 *src/pixels.cpp
 f31dc3a690a0c6f8aaab7deb997d5325 *tests/testthat.R
 43bfd4ed0cbd744473bb33983466a587 *tests/testthat/helper.R
 ee05484aa4ca6d143160eac518c75760 *tests/testthat/test-dataset.R
